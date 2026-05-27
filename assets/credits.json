@@ -1,0 +1,112 @@
+{
+  "hero": {
+    "src": "assets/img/hero.jpg",
+    "title": "FDR at Springwood in 1922 - FDR Presidential Library and Museum - Springwood Estate - Hyde Park NY - 2013-02-17",
+    "creator": "Tim Evanson",
+    "creator_url": "https://www.flickr.com/photos/23165290@N00",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/23165290@N00/8511110484",
+    "source": "flickr"
+  },
+  "services": {
+    "src": "assets/img/services.jpg",
+    "title": "Centrum Oost Manuele Therapie en Fysiotherapie Jeanette Schotkamp, Groningen (2019) 04",
+    "creator": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 20:53, 22 June 2019 (UTC)",
+    "creator_url": "https://commons.wikimedia.org/wiki/User:Donald_Trung",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=79880270",
+    "source": "wikimedia"
+  },
+  "exercise": {
+    "src": "assets/img/exercise.jpg",
+    "title": "ACRM Webinar Empowering the Body ~ Mind with the Imagination",
+    "creator": "ACRM-Rehabilitation",
+    "creator_url": "https://www.flickr.com/photos/92423552@N07",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/92423552@N07/52850934447",
+    "source": "flickr"
+  },
+  "about": {
+    "src": "assets/img/about.jpg",
+    "title": "File:Swanland Physiotherapy and Sports Injury Clinic - geograph.org.uk - 1568451.jpg",
+    "creator": "David Wright",
+    "creator_url": "https://www.geograph.org.uk/profile/1782",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=14320096",
+    "source": "wikimedia"
+  },
+  "lymph": {
+    "src": "assets/img/lymph.jpg",
+    "title": "Spa Concept",
+    "creator": "Healthy Living",
+    "creator_url": "https://stocksnap.io",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://stocksnap.io/photo/spa-concept-PN5KM1RHOG",
+    "source": "stocksnap"
+  },
+  "services": {
+    "src": "assets/img/services.jpg",
+    "title": "Spa 'Cinq Mondes'",
+    "creator": "CannesWayOfLife",
+    "creator_url": "https://www.flickr.com/photos/65909989@N07",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/65909989@N07/6108121867",
+    "source": "flickr"
+  },
+  "about": {
+    "src": "assets/img/about.jpg",
+    "title": "The view from Rochdale Station",
+    "creator": "Gerald England",
+    "creator_url": "https://geograph.org.uk/profile/22742",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.geograph.org.uk/photo/5278712",
+    "source": "geographorguk"
+  },
+  "lymph": {
+    "src": "assets/img/lymph.jpg",
+    "title": "Walking on Water",
+    "creator": "Lel4nd",
+    "creator_url": "https://www.flickr.com/photos/22779530@N02",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/22779530@N02/4243657159",
+    "source": "flickr"
+  },
+  "services": {
+    "src": "assets/img/services.jpg",
+    "title": "Information about Chiropractic Treatment",
+    "creator": "tomknudsen1",
+    "creator_url": "https://www.flickr.com/photos/146413535@N04",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/146413535@N04/28603890914",
+    "source": "flickr"
+  },
+  "exercise": {
+    "src": "assets/img/exercise.jpg",
+    "title": "Zapping from a different angle...",
+    "creator": "IndyDina with Mr. Wonderful",
+    "creator_url": "https://www.flickr.com/photos/68982768@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/68982768@N00/492937190",
+    "source": "flickr"
+  }
+}
